@@ -1,9 +1,9 @@
-package org.springframework.bean.factory.support;
+package org.springframework.beans.factory.support;
 
 import net.sf.cglib.proxy.Enhancer;
 import net.sf.cglib.proxy.MethodInterceptor;
-import org.springframework.bean.BeansException;
-import org.springframework.bean.factory.config.BeanDefinition;
+import org.springframework.beans.BeansException;
+import org.springframework.beans.factory.config.BeanDefinition;
 
 public class CglibSubclassingInstantiationStrategy implements InstantiationStrategy {
     /**

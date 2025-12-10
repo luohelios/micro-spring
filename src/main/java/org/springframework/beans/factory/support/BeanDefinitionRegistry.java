@@ -1,6 +1,6 @@
-package org.springframework.bean.factory.support;
+package org.springframework.beans.factory.support;
 
-import org.springframework.bean.factory.config.BeanDefinition;
+import org.springframework.beans.factory.config.BeanDefinition;
 
 public interface BeanDefinitionRegistry {
     // 注册beanDefinition

@@ -1,6 +1,6 @@
-package org.springframework.bean.factory.support;
+package org.springframework.beans.factory.support;
 
-import org.springframework.bean.factory.config.SingletonBeanRegistry;
+import org.springframework.beans.factory.config.SingletonBeanRegistry;
 
 import java.util.HashMap;
 
